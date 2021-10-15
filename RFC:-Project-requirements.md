@@ -46,7 +46,7 @@ A public retrospective tool easy to use for companies and teams. Participants ca
 
 **Database Schema**
 
-![as](https://drive.google.com/file/d/1-GCaYh8ZXTQ0D_NwL_ZcJPEFSXcgwq-V/view?usp=sharing)
+![db-schema](https://drive.google.com/file/d/1-GCaYh8ZXTQ0D_NwL_ZcJPEFSXcgwq-V/view?usp=sharing)
 
 ### Revisions:
 1. RFC created
