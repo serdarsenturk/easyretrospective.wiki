@@ -45,9 +45,11 @@ A public retrospective tool easy to use for companies and teams. Participants ca
  * Tabloda katilimcilara acilacak olan surveylarin oylanacak verileri ve survey'in suresini ayarlayabilmelidir.
 
 **Database Schema**
-![s](https://app.diagrams.net/#G1fM1qI-VIWGIwEREIMAdx9cR4YVgxH7RH)
+
+![as](https://drive.google.com/file/d/1-GCaYh8ZXTQ0D_NwL_ZcJPEFSXcgwq-V/view?usp=sharing)
+
 ### Revisions:
 1. RFC created
 2. Update for small changes
-
+3. Added Database Design
 
