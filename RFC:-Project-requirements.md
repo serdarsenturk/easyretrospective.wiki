@@ -51,7 +51,7 @@ A public retrospective tool easy to use for companies and teams. Participants ca
   
 **Database Schema**
 
-![db-schema](https://github.com/serdarsenturk/easyretrospective/blob/c801ee772b6630acf4cc620933a51cae3817e612/easyretrospective-ER-diagram01.jpeg)
+![db-schema](https://github.com/serdarsenturk/easyretrospective/blob/8ae1d98232cde2ebf467754ecdba488ba95eb798/easyretrospective-ER-diagram01.jpeg)
 ### Revisions:
 1. RFC created
 2. Update for small changes
