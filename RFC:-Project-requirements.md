@@ -51,10 +51,11 @@ A public retrospective tool easy to use for companies and teams. Participants ca
   
 **Database Schema**
 
-![db-schema](https://github.com/serdarsenturk/easyretrospective/blob/8ae1d98232cde2ebf467754ecdba488ba95eb798/easyretrospective-ER-diagram01.jpeg)
+![db-schema](https://github.com/serdarsenturk/easyretrospective/blob/63d5ecebda8443237897d79677b2d924dced5e84/docs/easyretrospective-ER-diagram.jpeg)
 ### Revisions:
 1. RFC created
 2. Update for small changes
-3. Added Database Design(ERD)
+3. Added Database Design(ER)
 4. Update Database Design(ERD)and writing language 
 5. Update Design section 
+6. Update Database Design (ER) 
