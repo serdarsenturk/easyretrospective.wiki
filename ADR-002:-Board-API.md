@@ -17,7 +17,7 @@ Unless developing locally, all API requests must be authenticated with a token g
 
 `GET api/v1/teams/<code>/boards/` expects return all boards of team's members.
 
-`POST api/v1/boards/` expects a create a board with `capacity`, `password` headers.
+`POST api/v1/members/me/boards/` expects a create a board with `capacity`, `password` headers.
 
 ## Decision
 
