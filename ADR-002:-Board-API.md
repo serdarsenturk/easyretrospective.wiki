@@ -23,7 +23,7 @@ Unless developing locally, all API requests must be authenticated with a token g
 
 ## Decision
 
-Appected
+Accepted
 
 ## Consequences
 
