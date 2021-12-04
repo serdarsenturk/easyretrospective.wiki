@@ -17,13 +17,13 @@ Unless developing locally, all API requests must be authenticated with a token g
 
 `GET /api/v1/teams/<team_id>/boards` expects return all boards of team's members.
 
-`GET /api/v1/members/<member_id>/boards/<code>` expects return board with `code` and member's `member_id`.
+`GET /api/v1/boards/<code>` expects return board with `code`.
 
-`POST /api/v1/members/<member_id>/boards` expects a create a board with `capacity`, `password` headers.
+`POST /api/v1/members/<member_id>/boards` expects a create a board.
 
 ## Decision
 
-Proposing
+Appected
 
 ## Consequences
 
