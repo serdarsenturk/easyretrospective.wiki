@@ -30,11 +30,50 @@ Users as clicked Delete button on `Column` card client sends to request `DELETE 
 * #### Board page when new card is created
 Users as entered `Comment` and pressed enter client sends to request `POST /api/v1/member/<member_id>/boards/<code>/columns/<column_id>/cards` endpoint on back-end application. The route's, `create_card`, function triggers `card-created` event with `board-code` channel with new **`Card`** payload. Then `card` component `componentDidMount` function subscribe to `board-code` channel where was triggered from back-end application and bind `card-created` event.
 
+> Trigger function
+
+```bash
+Event: `card-created`, Channel: `board-code`
+
+Payload:
+{
+    "column_id": 198,
+    "content": "That's not me",
+    "id": 151,
+    "member_id": 1
+}
+```
+
 * #### Board page when card is updated
 Users as entered new `Comment` on the same card and pressed enter client sends to request `PUT /api/v1/member/<member_id>/boards/<code>/columns/<column_id>/cards/<card_id>/content` endpoint on back-end application. The route's, `modify_card_by_id`, function triggers `card-updated` event with `board-code` channel with updated **`Card content`** payload. Then `card` component `componentDidMount` function subscribe to `board-code` channel where was triggered from back-end application and bind `updated` event.
 
+> Trigger function
+
+```bash
+Event: `card-updated`, Channel: `board-code`
+
+Payload:
+{
+    "content": "That's me",
+}
+```
+
 * #### Board page when card is deleted
 Users as clicked `Delete` button on card client sends to request `DELETE /api/v1/member/<member_id>/boards/<code>/columns/<column_id>/cards/<card_id>` endpoint on back-end application. The route's, `delete_card_by_id`, function triggers `card-deleted` event with `board-code` channel and sends deleted **`Card`** payload. Then `card` component `componentDidMount` function subscribe to `board-code` channel where was triggered from back-end application and bind `card-deleted` event.
+
+> Trigger function
+
+```bash
+Event: `card-deleted`, Channel: `board-code`
+
+Payload:
+{
+    "column_id": 198,
+    "content": "That's not me",
+    "id": 151,
+    "member_id": 1
+}
+```
 
 ## Decision
 Proposing
