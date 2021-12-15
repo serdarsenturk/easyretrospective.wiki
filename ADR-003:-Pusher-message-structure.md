@@ -19,23 +19,6 @@ Event: `board-created`, Channel: `board-code`
 Payload:
 {
     "code": "bNJeAmRj",
-    "columns": [
-        {
-            "cards": [],
-            "id": 201,
-            "name": "What went well"
-        },
-        {
-            "cards": [],
-            "id": 202,
-            "name": "What didn't go well "
-        },
-        {
-            "cards": [],
-            "id": 203,
-            "name": "To improve"
-        }
-    ],
     "date": "2021-12-15T20:01:53.801041",
     "member_id": 1,
     "name": "Retro 15/12/21",
@@ -81,7 +64,6 @@ Event: `column-created`, Channel: `board-code`
 
 Payload:
 {
-    "cards": [],
     "id": 204,
     "name": "WHY"
 }
