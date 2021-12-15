@@ -52,6 +52,7 @@ Event: `board-updated`, Channel: `board-code`
 
 Payload:
 {
+    "code": bNJeAmRj,
     "name": "Retro 16/12/21",
 }
 ```
@@ -66,26 +67,7 @@ Event: `board-deleted`, Channel: `board-code`
 Payload:
 {
     "code": "bNJeAmRj",
-    "columns": [
-        {
-            "cards": [],
-            "id": 201,
-            "name": "What went well"
-        },
-        {
-            "cards": [],
-            "id": 202,
-            "name": "What didn't go well "
-        },
-        {
-            "cards": [],
-            "id": 203,
-            "name": "To improve"
-        }
-    ],
-    "date": "2021-12-15T20:01:53.801041",
     "member_id": 1,
-    "name": "Retro 15/12/21",
     "team_id": null
 }
 ```
@@ -114,6 +96,7 @@ Event: `column-updated`, Channel: `board-code`
 
 Payload:
 {
+    "id": 201
     "name": "WHY NOT"
 }
 ```
@@ -128,8 +111,7 @@ Event: `column-deleted`, Channel: `board-code`
 Payload:
 {
     "cards": [],
-    "id": 204,
-    "name": "WHY"
+    "id": 204
 }
 ```
 
@@ -160,6 +142,7 @@ Event: `card-updated`, Channel: `board-code`
 
 Payload:
 {
+    "id": 250,
     "content": "That's me",
 }
 ```
@@ -175,7 +158,6 @@ Event: `card-deleted`, Channel: `board-code`
 Payload:
 {
     "column_id": 198,
-    "content": "That's not me",
     "id": 151,
     "member_id": 1
 }
