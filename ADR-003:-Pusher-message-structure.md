@@ -92,7 +92,6 @@ Event: `column-deleted`, Channel: `board-code`
 
 Payload:
 {
-    "cards": [],
     "id": 204
 }
 ```
