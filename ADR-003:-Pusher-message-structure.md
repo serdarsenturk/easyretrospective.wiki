@@ -145,7 +145,7 @@ Payload:
 ```
 
 ## Decision
-Proposing
+Approved
 
 ## Consequences
 
