@@ -65,7 +65,8 @@ Event: `column-created`, Channel: `board-code`
 Payload:
 {
     "id": 204,
-    "name": "WHY"
+    "name": "WHY",
+    "cards": [],
 }
 ```
 
@@ -79,7 +80,8 @@ Event: `column-updated`, Channel: `board-code`
 Payload:
 {
     "id": 201
-    "name": "WHY NOT"
+    "name": "WHY NOT",
+    "cards": [],
 }
 ```
 
@@ -102,7 +104,7 @@ Users as entered `Comment` and pressed enter client sends to request `POST /api/
 > Trigger function
 
 ```bash
-Event: `card-created`, Channel: `board-code`
+Event: `card-created`, Channel: `board-{code}-{column-id}`
 
 Payload:
 {
@@ -119,7 +121,7 @@ Users as entered new `Comment` on the same card and pressed enter client sends t
 > Trigger function
 
 ```bash
-Event: `card-updated`, Channel: `board-code`
+Event: `card-updated`, Channel: `board-{code}-{column-id}`
 
 Payload:
 {
@@ -134,7 +136,7 @@ Users as clicked `Delete` button on card client sends to request `DELETE /api/v1
 > Trigger function
 
 ```bash
-Event: `card-deleted`, Channel: `board-code`
+Event: `card-deleted`, Channel: `board-{code}-{column-id}`
 
 Payload:
 {
