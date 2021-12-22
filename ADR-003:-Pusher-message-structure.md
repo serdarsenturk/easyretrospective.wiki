@@ -14,7 +14,7 @@ Users as clicked `Create Board` button client sends to request `POST /api/v1/mem
 
 > Trigger function
 ```bash
-Event: `board-created`, Channel: `board-code`
+Event: `board-created`, Channel: `member-id`
 
 Payload:
 {
@@ -31,7 +31,7 @@ Users as clicked `Textbox` and renamed `board name` client sends to request `PUT
 
 > Trigger function
 ```bash
-Event: `board-updated`, Channel: `board-code`
+Event: `board-updated`, Channel: `member-id`
 
 Payload:
 {
@@ -60,7 +60,7 @@ Users as entered `New column` name and clicked add button client sends to reques
 
 > Trigger function
 ```bash
-Event: `column-created`, Channel: `board-code`
+Event: `column-created`, Channel: `member-id`
 
 Payload:
 {
