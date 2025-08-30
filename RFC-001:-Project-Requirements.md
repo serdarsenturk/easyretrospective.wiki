@@ -49,7 +49,7 @@ A public retrospective tool easy to use for companies and teams. Participants ca
   * A simple interface for users, that is, it should be designed.
   * Users can send their questions and complaints to a specified e-mail address.
   
-**Database Schema**
+**Database ER Diagram**
 
 ![db-schema](https://github.com/serdarsenturk/easyretrospective/blob/63d5ecebda8443237897d79677b2d924dced5e84/docs/easyretrospective-ER-diagram.jpeg)
 ### Revisions:
